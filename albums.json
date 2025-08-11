@@ -1,0 +1,205 @@
+[
+    {
+         "sku": "M034",
+         "title": "Cuando nadie ve",
+         "artist": "Morat",
+         "genre": "Rock",
+         "release_year": "2018",
+         "format": "CD",
+         "price": 82000         ,
+         "stock": 10,
+         "rating": 4.7,
+         "tags":["clasico", "coleccionable"],
+         "label": {
+            "name": "Tin records",
+            "country": "España"
+         }
+        },
+
+        {
+            "sku": "M018",
+            "title": "El problema",
+            "artist": "Ricardo Arjona",
+            "genre": "Romantica",
+            "release_year": "2004",
+            "format": "CD",
+            "price": 97000         ,
+            "stock": 20,
+            "rating": 4.9,
+            "tags":["clasico", "coleccionable"],
+            "label": {
+               "name": "Global records",
+               "country": "Chile"
+            }
+        },
+
+        {
+            "sku": "M059",
+            "title": "Rosas",
+            "artist": "La Oreja De Vangot",
+            "genre": "Jazz",
+            "release_year": "1995",
+            "format": "Vinilo",
+            "price": 50000         ,
+            "stock": 21,
+            "rating": 3.7,
+            "tags":["clasico", "edicion especial"],
+            "label": {
+               "name": "music studios",
+               "country": "España"
+            }
+        },
+
+        {
+            "sku": "M012",
+            "title": "Thriller",
+            "artist": "Sebastian Yatra",
+            "genre": "Romantica",
+            "release_year": "2015",
+            "format": "CD",
+            "price": 56500,
+            "stock": 55,
+            "rating": 4.8,
+            "tags":["edicion especial", "coleccionable"],
+            "label": {
+               "name": "music studios",
+               "country": "Colombia"
+            }
+        },
+
+        {
+            "sku": "M025",
+            "title": "echame la culpa",
+            "artist": "Luis Fonsi",
+            "genre": "Despecho",
+            "release_year": "2016",
+            "format": "Vinilo",
+            "price": 20800         ,
+            "stock": 4,
+            "rating": 4.1,
+            "tags":["clasico", "coleccionable"],
+            "label": {
+               "name": "music studios",
+               "country": "Venezuela"
+            }
+        },
+
+        {
+            "sku": "M043",
+            "title": "Taboo",
+            "artist": "Don Omar",
+            "genre": "Lambada",
+            "release_year": "2013",
+            "format": "CD",
+            "price": 100000         ,
+            "stock": 40,
+            "rating": 5.0,
+            "tags":["coleccionable", "edicion especial"],
+            "label": {
+               "name": "Tin records",
+               "country": "Brazil"
+            }
+        },
+
+        {
+            "sku": "M101",
+            "title": "Shape of you",
+            "artist": "Edd Sherman",
+            "genre": "Romantica",
+            "release_year": "2011",
+            "format": "Vinilo",
+            "price": 182000         ,
+            "stock": 8,
+            "rating": 5.0,
+            "tags":["clasico", "coleccionable"],
+            "label": {
+               "name": "Tin records",
+               "country": "Estados Unidos"
+            }
+        },
+
+        {
+            "sku": "M100",
+            "title": "Felices los 4",
+            "artist": "Maluma",
+            "genre": "Jazz",
+            "release_year": "2015",
+            "format": "CD",
+            "price": 8000         ,
+            "stock": 18,
+            "rating": 2.7,
+            "tags":["edicion especial", "coleccionable"],
+            "label": {
+               "name": "Tin records",
+               "country": "Ecuador"
+            }
+        },
+
+        {
+            "sku": "M18",
+            "title": "Noviembre sin ti",
+            "artist": "Reik",
+            "genre": "Rock",
+            "release_year": "2010",
+            "format": "Vinilo",
+            "price": 52000         ,
+            "stock": 1,
+            "rating": 4.7,
+            "tags":["clasico", "coleccionable"],
+            "label": {
+               "name": "Tin records",
+               "country": "España"
+            }
+        },
+
+        {
+            "sku": "M57",
+            "title": "A puro dolor",
+            "artist": "Emiliano",
+            "genre": "Salsa",
+            "release_year": "1985",
+            "format": "CD",
+            "price": 52050         ,
+            "stock": 20,
+            "rating": 2.9,
+            "tags":["clasico", "edicion especial"],
+            "label": {
+               "name": "Tin records",
+               "country": "España"
+            }
+        },
+
+        {
+            "sku": "M11",
+            "title": "Cupido fallo",
+            "artist": "Pipe Bueno",
+            "genre": "Cantina",
+            "release_year": "2017",
+            "format": "CD",
+            "price": 55200         ,
+            "stock": 65,
+            "rating": 3.4,
+            "tags":["clasico", "coleccionable"],
+            "label": {
+               "name": "Tin records",
+               "country": "Colombia"
+            }
+        },
+
+        {
+            "sku": "M01",
+            "title": "Alone",
+            "artist": "Alan Walker",
+            "genre": "Electronica",
+            "release_year": "2016",
+            "format": "CD",
+            "price": 58000         ,
+            "stock": 101,
+            "rating": 4.2,
+            "tags":["clasico", "edicion especial"],
+            "label": {
+               "name": "Tin records",
+               "country": "Estados Unidos"
+            }
+        }
+]
